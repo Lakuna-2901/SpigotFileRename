@@ -1,6 +1,7 @@
 main: com.b5team.spigotfilerename.Main
 name: SpigotFileRename
-version: 1.0.1-SNAPSHOT
+version: 1.0.1-lakuna.1
+api-version: '1.21'
 author: bbruno5
 description: Utility for replace files with backup in Bukkit/Spigot servers
 commands:
