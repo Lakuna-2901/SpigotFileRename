@@ -6,7 +6,7 @@
 
     <groupId>com.b5team.spigotfilerename</groupId>
     <artifactId>SpigotFileRename</artifactId>
-    <version>1.0.1-lakuna.1</version>
+    <version>1.0.1-lakuna.2</version>
     <packaging>jar</packaging>
 
     <name>SpigotFileRename</name>

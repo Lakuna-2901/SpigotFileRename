@@ -3,6 +3,7 @@ package com.b5team.spigotfilerename;
 import java.util.logging.Level;
 import java.util.logging.Logger;
 
+import org.bukkit.ChatColor;
 import org.bukkit.command.BlockCommandSender;
 import org.bukkit.command.Command;
 import org.bukkit.command.CommandSender;
@@ -51,7 +52,7 @@ public class Main extends JavaPlugin {
 	        	} else if (sender instanceof Player) {
 	        		
 	        		Player plsender = (Player) sender;
-	        		plsender.sendMessage("&4You are not allowed to use this command.");
+	        		plsender.sendMessage(ChatColor.translateAlternateColorCodes('&', "&4You are not allowed to use this command."));
 	        	}
 			} catch (Exception e) {
 				logger.log(Level.SEVERE, "[SpigotFileRename] Impossible to make utils request.", e);
